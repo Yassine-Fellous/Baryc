@@ -1,0 +1,31 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated datasets & checkpoints (reproducible via prepare_data.py / run_poc.py)
+data/
+exchange/
+worker_cache/
+*.safetensors
+*.bin
+*.log
+
+# Generated Kaggle bundles, probes, outputs & session secrets
+kaggle/worker_1/
+kaggle/worker_2/
+kaggle/gpu_probe/
+kaggle/gpu_probe_check/
+kaggle/gpu_probe_out/
+kaggle/poc_check/
+kaggle/output_t4/
+kaggle/output_t4_v3/
+kaggle/kaggle_run_poc.py
+
+# Secrets & OS files
+.env
+*token*
+*.key
+.DS_Store

@@ -1,0 +1,14 @@
+# Core ML & serialization
+torch>=2.4.0
+safetensors>=0.4.5
+transformers>=4.46.0
+numpy>=1.26.0
+
+# V2 Decentralized Orchestrator & Remote Worker (HTTP)
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.12
+httpx>=0.27.0
+
+# Optional: Kaggle GPU runner CLI
+kaggle>=2.0.0

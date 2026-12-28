@@ -1,0 +1,14 @@
+{
+  "id": "yassinefellous/minimind-decentralized-poc",
+  "title": "MiniMind Decentralized POC",
+  "code_file": "kaggle_run_poc.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
